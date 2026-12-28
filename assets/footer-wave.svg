@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="120" viewBox="0 0 1200 120" fill="none">
+  <defs>
+    <linearGradient id="waveGrad" x1="0" y1="0" x2="1200" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#e50914" stop-opacity="0.35"/>
+      <stop offset="50%" stop-color="#2563eb" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#46d369" stop-opacity="0.35"/>
+    </linearGradient>
+    <linearGradient id="waveGrad2" x1="0" y1="0" x2="1200" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.25"/>
+      <stop offset="50%" stop-color="#e50914" stop-opacity="0.25"/>
+      <stop offset="100%" stop-color="#f97316" stop-opacity="0.25"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="120" rx="14" fill="#0d0e12"/>
+  <path d="M0 70 Q 300 25 600 70 T 1200 70 L 1200 120 L 0 120 Z" fill="url(#waveGrad)">
+    <animate attributeName="d"
+      values="M0 70 Q 300 25 600 70 T 1200 70 L 1200 120 L 0 120 Z;
+              M0 65 Q 300 100 600 60 T 1200 65 L 1200 120 L 0 120 Z;
+              M0 70 Q 300 25 600 70 T 1200 70 L 1200 120 L 0 120 Z"
+      dur="7s" repeatCount="indefinite"/>
+  </path>
+  <path d="M0 80 Q 300 110 600 75 T 1200 80 L 1200 120 L 0 120 Z" fill="url(#waveGrad2)">
+    <animate attributeName="d"
+      values="M0 80 Q 300 110 600 75 T 1200 80 L 1200 120 L 0 120 Z;
+              M0 75 Q 300 40 600 85 T 1200 75 L 1200 120 L 0 120 Z;
+              M0 80 Q 300 110 600 75 T 1200 80 L 1200 120 L 0 120 Z"
+      dur="9s" repeatCount="indefinite"/>
+  </path>
+
+  <text x="600" y="54" text-anchor="middle" fill="#ffffff" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="16" font-weight="600">Thanks for stopping by! Let's build something great together.</text>
+</svg>

@@ -4,19 +4,30 @@
 
 <br/><br/>
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ritujeet-saha)
-[![Email](https://img.shields.io/badge/Email-Contact_Me-e50914?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ritujeetsaha7777@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect_With_Me-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ritujeet-saha)
+<br/>
+[![Email](https://img.shields.io/badge/Email-ritujeetsaha7777%40gmail.com-e50914?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ritujeetsaha7777@gmail.com)
+<br/>
 [![GitHub](https://img.shields.io/badge/GitHub-RitujeetSaha--2007-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/RitujeetSaha-2007)
 
 </div>
 
 ---
 
+### ✨ What I Craft
+
+<div align="center">
+
+<img src="./assets/highlights.svg" alt="Engineering Highlights" width="100%" />
+
+</div>
+
+---
+
 ### 🚀 About Me
-- 🔭 Currently building portfolio-grade full-stack applications with **Next.js**, **TypeScript**, and **React**.
-- 🎨 Passionate about **UI/UX craft**, 60fps micro-interactions, and clean component architecture.
-- ⚡ Always learning new technologies and shipping incremental, well-documented code.
-- 📫 Reach out anytime at **ritujeetsaha7777@gmail.com**
+- 🔭 Building portfolio-grade full-stack applications with **Next.js**, **TypeScript**, and **React**.
+- 🎨 Obsessed with **UI/UX craft**, 60fps micro-interactions, and clean component architecture.
+- ⚡ Shipping incremental, well-documented code with meaningful Git workflows.
 
 ---
 
@@ -41,12 +52,12 @@
 
 | Project | What I Built | Tech Stack |
 | :--- | :--- | :--- |
-| **[🎬 StreamFlix (Netflix Clone)](https://github.com/RitujeetSaha-2007/netflix_clone)** | Server-side TMDB API proxy, multi-profile switcher with Kids Mode, `Ctrl+K` Command Palette, genre-based recommendations, and Ambilight hover cards. | Next.js, TypeScript, CSS Modules |
+| **[🎬 StreamFlix (Netflix Clone)](https://github.com/RitujeetSaha-2007/netflix_clone)** | Server-side TMDB API proxy, multi-profile switcher with Kids Mode, `Ctrl+K` Command Palette, genre recommendations, and Ambilight hover cards. | Next.js, TypeScript, CSS Modules |
 | **[🚌 Transitix](https://github.com/RitujeetSaha-2007/Transitix)** | Interactive transit and travel web application with clean, responsive UI. | JavaScript, HTML, CSS |
 | **[📚 Study Task Board](https://github.com/RitujeetSaha-2007/study-task-board)** | Clean task and study workflow organizer for daily productivity. | JavaScript, HTML, CSS |
 
 ---
 
 <div align="center">
-  <sub>Thanks for visiting my profile! Feel free to explore my repositories or connect on LinkedIn.</sub>
+  <sub>Thanks for stopping by! Let's build something great together.</sub>
 </div>

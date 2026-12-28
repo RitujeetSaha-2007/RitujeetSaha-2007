@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="210" viewBox="0 0 1200 210" fill="none">
+  <defs>
+    <linearGradient id="cardBg1" x1="0" y1="0" x2="380" y2="190" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#161b22"/>
+      <stop offset="100%" stop-color="#1f0b10"/>
+    </linearGradient>
+    <linearGradient id="cardBg2" x1="0" y1="0" x2="380" y2="190" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#161b22"/>
+      <stop offset="100%" stop-color="#0d1d35"/>
+    </linearGradient>
+    <linearGradient id="cardBg3" x1="0" y1="0" x2="380" y2="190" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#161b22"/>
+      <stop offset="100%" stop-color="#0b241c"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Card 1 -->
+  <rect x="10" y="10" width="380" height="190" rx="14" fill="url(#cardBg1)" stroke="rgba(229,9,20,0.35)" stroke-width="1.2"/>
+  <circle cx="44" cy="48" r="14" fill="rgba(229,9,20,0.18)"/>
+  <circle cx="44" cy="48" r="5" fill="#e50914">
+    <animate attributeName="opacity" values="0.6;1;0.6" dur="2.4s" repeatCount="indefinite"/>
+  </circle>
+  <text x="70" y="54" fill="#ffffff" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-weight="700" font-size="19">Cinematic Frontend</text>
+  <text x="32" y="96" fill="#c9d1d9" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="15">Pixel-accurate interfaces with smooth</text>
+  <text x="32" y="120" fill="#c9d1d9" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="15">GPU-composited animations, dark themes,</text>
+  <text x="32" y="144" fill="#c9d1d9" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="15">and responsive mobile-first layouts.</text>
+  <text x="32" y="176" fill="#ff7b72" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13">Next.js · React · CSS Modules</text>
+
+  <!-- Card 2 -->
+  <rect x="410" y="10" width="380" height="190" rx="14" fill="url(#cardBg2)" stroke="rgba(56,189,248,0.35)" stroke-width="1.2"/>
+  <circle cx="444" cy="48" r="14" fill="rgba(56,189,248,0.18)"/>
+  <circle cx="444" cy="48" r="5" fill="#38bdf8">
+    <animate attributeName="opacity" values="0.6;1;0.6" dur="2.8s" repeatCount="indefinite"/>
+  </circle>
+  <text x="470" y="54" fill="#ffffff" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-weight="700" font-size="19">Full-Stack Architecture</text>
+  <text x="432" y="96" fill="#c9d1d9" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="15">Type-safe server routes, secure API</text>
+  <text x="432" y="120" fill="#c9d1d9" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="15">proxies, debounced search, and clean</text>
+  <text x="432" y="144" fill="#c9d1d9" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="15">state persistence across user profiles.</text>
+  <text x="432" y="176" fill="#79c0ff" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13">TypeScript · Node.js · REST APIs</text>
+
+  <!-- Card 3 -->
+  <rect x="810" y="10" width="380" height="190" rx="14" fill="url(#cardBg3)" stroke="rgba(70,211,105,0.35)" stroke-width="1.2"/>
+  <circle cx="844" cy="48" r="14" fill="rgba(70,211,105,0.18)"/>
+  <circle cx="844" cy="48" r="5" fill="#46d369">
+    <animate attributeName="opacity" values="0.6;1;0.6" dur="3.1s" repeatCount="indefinite"/>
+  </circle>
+  <text x="870" y="54" fill="#ffffff" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-weight="700" font-size="19">Power-User UX</text>
+  <text x="832" y="96" fill="#c9d1d9" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="15">Keyboard-first command palettes,</text>
+  <text x="832" y="120" fill="#c9d1d9" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="15">smart content recommendations, and</text>
+  <text x="832" y="144" fill="#c9d1d9" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="15">accessible, zero-lag interactions.</text>
+  <text x="832" y="176" fill="#7ee787" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13">Ctrl+K · A11y · 120fps Motion</text>
+</svg>

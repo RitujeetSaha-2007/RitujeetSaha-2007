@@ -1,50 +1,65 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" fill="none">
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="310" viewBox="0 0 1200 310" fill="none">
   <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="1200" y2="300" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#0d0e12"/>
-      <stop offset="55%" stop-color="#14161f"/>
+    <linearGradient id="bg" x1="0" y1="0" x2="1200" y2="310" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0b0c10"/>
+      <stop offset="55%" stop-color="#131620"/>
       <stop offset="100%" stop-color="#22090e"/>
     </linearGradient>
-    <radialGradient id="glowRed" cx="85%" cy="20%" r="50%">
-      <stop offset="0%" stop-color="#e50914" stop-opacity="0.32"/>
+    <radialGradient id="glowRed" cx="85%" cy="22%" r="52%">
+      <stop offset="0%" stop-color="#e50914" stop-opacity="0.36"/>
       <stop offset="100%" stop-color="#e50914" stop-opacity="0"/>
     </radialGradient>
-    <radialGradient id="glowBlue" cx="15%" cy="85%" r="48%">
-      <stop offset="0%" stop-color="#2563eb" stop-opacity="0.22"/>
+    <radialGradient id="glowBlue" cx="15%" cy="85%" r="50%">
+      <stop offset="0%" stop-color="#2563eb" stop-opacity="0.26"/>
       <stop offset="100%" stop-color="#2563eb" stop-opacity="0"/>
     </radialGradient>
-    <linearGradient id="accentLine" x1="0" y1="0" x2="420" y2="0" gradientUnits="userSpaceOnUse">
+    <linearGradient id="accentLine" x1="0" y1="0" x2="440" y2="0" gradientUnits="userSpaceOnUse">
       <stop offset="0%" stop-color="#e50914"/>
-      <stop offset="60%" stop-color="#f97316"/>
+      <stop offset="55%" stop-color="#f97316"/>
       <stop offset="100%" stop-color="#38bdf8" stop-opacity="0"/>
     </linearGradient>
   </defs>
 
-  <rect width="1200" height="300" rx="16" fill="url(#bg)"/>
-  <rect width="1200" height="300" rx="16" fill="url(#glowRed)"/>
-  <rect width="1200" height="300" rx="16" fill="url(#glowBlue)"/>
-  <rect x="1" y="1" width="1198" height="298" rx="15" stroke="rgba(255,255,255,0.1)" stroke-width="1.5"/>
+  <rect width="1200" height="310" rx="16" fill="url(#bg)"/>
+  <rect width="1200" height="310" rx="16" fill="url(#glowRed)">
+    <animate attributeName="opacity" values="0.75;1;0.75" dur="5s" repeatCount="indefinite"/>
+  </rect>
+  <rect width="1200" height="310" rx="16" fill="url(#glowBlue)">
+    <animate attributeName="opacity" values="0.7;1;0.7" dur="6.5s" repeatCount="indefinite"/>
+  </rect>
+  <rect x="1" y="1" width="1198" height="308" rx="15" stroke="rgba(255,255,255,0.12)" stroke-width="1.5"/>
 
-  <!-- Subtle terminal window dots -->
+  <!-- Terminal header -->
   <circle cx="54" cy="44" r="6" fill="#ff5f56"/>
   <circle cx="76" cy="44" r="6" fill="#ffbd2e"/>
   <circle cx="98" cy="44" r="6" fill="#27c93f"/>
   <text x="122" y="49" fill="#8b949e" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="14">~/ritujeet-saha — portfolio</text>
+  <rect x="352" y="36" width="8" height="16" fill="#e50914">
+    <animate attributeName="opacity" values="1;0;1" dur="1.1s" repeatCount="indefinite"/>
+  </rect>
+
+  <!-- Live status pill -->
+  <rect x="54" y="72" width="218" height="28" rx="14" fill="rgba(39, 201, 63, 0.12)" stroke="rgba(39, 201, 63, 0.4)" stroke-width="1"/>
+  <circle cx="72" cy="86" r="4.5" fill="#27c93f">
+    <animate attributeName="r" values="3.5;5.5;3.5" dur="2s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="1;0.5;1" dur="2s" repeatCount="indefinite"/>
+  </circle>
+  <text x="86" y="90" fill="#7ee787" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" font-weight="600" letter-spacing="0.4">OPEN TO COLLABORATION</text>
 
   <!-- Main Heading -->
-  <text x="54" y="146" fill="#ffffff" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-weight="800" font-size="56" letter-spacing="-1">Ritujeet Saha</text>
-  <rect x="54" y="168" width="420" height="4" rx="2" fill="url(#accentLine)"/>
+  <text x="54" y="158" fill="#ffffff" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-weight="800" font-size="56" letter-spacing="-1">Ritujeet Saha</text>
+  <rect x="54" y="178" width="440" height="4" rx="2" fill="url(#accentLine)"/>
 
   <!-- Subtitle -->
-  <text x="54" y="212" fill="#d0d7de" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-weight="500" font-size="22">Full-Stack Web Developer  ·  Next.js  ·  TypeScript  ·  React</text>
-  <text x="54" y="246" fill="#8b949e" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-weight="400" font-size="16">Crafting fast, cinematic, and interactive web applications</text>
+  <text x="54" y="222" fill="#e6edf3" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-weight="500" font-size="22">Full-Stack Web Developer  ·  Next.js  ·  TypeScript  ·  React</text>
+  <text x="54" y="256" fill="#8b949e" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-weight="400" font-size="16">Crafting fast, cinematic, and interactive web applications</text>
 
   <!-- Decorative code snippet card on right -->
-  <rect x="815" y="64" width="330" height="172" rx="12" fill="rgba(13, 17, 23, 0.72)" stroke="rgba(255,255,255,0.12)" stroke-width="1"/>
+  <rect x="815" y="64" width="330" height="184" rx="12" fill="rgba(13, 17, 23, 0.78)" stroke="rgba(255,255,255,0.14)" stroke-width="1"/>
   <text x="840" y="102" fill="#ff7b72" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="15">const <tspan fill="#79c0ff">developer</tspan> = {</text>
   <text x="858" y="130" fill="#d2a8ff" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="14">name: <tspan fill="#a5d6ff">'Ritujeet Saha'</tspan>,</text>
   <text x="858" y="156" fill="#d2a8ff" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="14">focus: <tspan fill="#a5d6ff">'Full-Stack Web'</tspan>,</text>
   <text x="858" y="182" fill="#d2a8ff" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="14">stack: <tspan fill="#a5d6ff">['Next.js', 'TS']</tspan>,</text>
-  <text x="858" y="208" fill="#d2a8ff" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="14">openToWork: <tspan fill="#79c0ff">true</tspan></text>
-  <text x="840" y="226" fill="#ff7b72" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="15">};</text>
+  <text x="858" y="208" fill="#d2a8ff" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="14">craft: <tspan fill="#7ee787">'60fps UI &amp; APIs'</tspan></text>
+  <text x="840" y="232" fill="#ff7b72" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="15">};</text>
 </svg>

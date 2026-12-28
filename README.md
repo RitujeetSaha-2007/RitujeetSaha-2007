@@ -24,13 +24,6 @@
 
 ---
 
-### 🚀 About Me
-- 🔭 Building portfolio-grade full-stack applications with **Next.js**, **TypeScript**, and **React**.
-- 🎨 Obsessed with **UI/UX craft**, 60fps micro-interactions, and clean component architecture.
-- ⚡ Shipping incremental, well-documented code with meaningful Git workflows.
-
----
-
 ### 🛠️ Tech Stack
 
 <div align="center">
@@ -50,14 +43,22 @@
 
 ### 📌 Featured Projects
 
-| Project | What I Built | Tech Stack |
-| :--- | :--- | :--- |
-| **[🎬 StreamFlix (Netflix Clone)](https://github.com/RitujeetSaha-2007/netflix_clone)** | Server-side TMDB API proxy, multi-profile switcher with Kids Mode, `Ctrl+K` Command Palette, genre recommendations, and Ambilight hover cards. | Next.js, TypeScript, CSS Modules |
-| **[🚌 Transitix](https://github.com/RitujeetSaha-2007/Transitix)** | Interactive transit and travel web application with clean, responsive UI. | JavaScript, HTML, CSS |
-| **[📚 Study Task Board](https://github.com/RitujeetSaha-2007/study-task-board)** | Clean task and study workflow organizer for daily productivity. | JavaScript, HTML, CSS |
+<div align="center">
+
+<img src="./assets/projects.svg" alt="Featured Projects — StreamFlix, Transitix, Study Task Board" width="100%" />
+
+<br/><br/>
+
+[![StreamFlix](https://img.shields.io/badge/Open_StreamFlix-Netflix_Clone-e50914?style=for-the-badge&logo=github&logoColor=white)](https://github.com/RitujeetSaha-2007/netflix_clone)
+[![Transitix](https://img.shields.io/badge/Open_Transitix-Web_App-2563eb?style=for-the-badge&logo=github&logoColor=white)](https://github.com/RitujeetSaha-2007/Transitix)
+[![Study Task Board](https://img.shields.io/badge/Open_Study_Task_Board-Productivity-059669?style=for-the-badge&logo=github&logoColor=white)](https://github.com/RitujeetSaha-2007/study-task-board)
+
+</div>
 
 ---
 
 <div align="center">
-  <sub>Thanks for stopping by! Let's build something great together.</sub>
+
+<img src="./assets/footer-wave.svg" alt="Thanks for stopping by!" width="100%" />
+
 </div>

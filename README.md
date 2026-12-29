@@ -4,6 +4,8 @@
 
 <br/><br/>
 
+[![Portfolio](https://img.shields.io/badge/Portfolio-Visit_Live_Site-f59e0b?style=for-the-badge&logo=vercel&logoColor=white)](https://portfolio-website-eta-eight-88.vercel.app/)
+<br/>
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect_With_Me-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ritujeet-saha)
 <br/>
 [![Email](https://img.shields.io/badge/Email-ritujeetsaha7777%40gmail.com-e50914?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ritujeetsaha7777@gmail.com)
